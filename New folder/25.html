@@ -1,0 +1,38 @@
+<!-- *Write a program that will allow someone to guess a four digit pin exactly 4 times. If the user guesses the number correctly. It prints “That wa + correct!” Otherwise it will print “Sorry that was wrong.” Program stops after the 4th attempt of if they got it right.*/ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function guessPinGame() {
+  const correctPin = "1234";  // You can change this to any 4-digit PIN
+  let attempts = 0;
+  const maxAttempts = 4;
+
+  while (attempts < maxAttempts) {
+    let guess = prompt(`Attempt ${attempts + 1}: Enter your 4-digit PIN:`);
+
+    if (guess === correctPin) {
+      alert("That was correct!");
+      return; // Exit the function
+    } else {
+      alert("Sorry, that was wrong.");
+    }
+
+    attempts++;
+  }
+
+  alert("You've used all 4 attempts. Access denied.");
+}
+
+// Run the game
+guessPinGame();
+
+    </script>
+</body>
+</html>
